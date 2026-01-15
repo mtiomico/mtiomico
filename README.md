@@ -1,7 +1,7 @@
 ## Hi, I'm Miguel 👋
 
 Service Manager at LinkedIn | Aspiring Backend Engineer  
-I build automation tools, incident/change workflows, and backend projects.
+I plan on building automation tools, incident/change workflows, and backend projects.
 --
 
 - 🔭 I’m currently working on building my portfolio.
